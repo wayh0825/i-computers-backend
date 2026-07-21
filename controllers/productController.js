@@ -157,3 +157,5 @@ export async function getProductById(req, res) {
       .json({ message: "Error fetching product.", error: error.message });
   }
 }
+
+export async function searchProducts(req, res) {}
